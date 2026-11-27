@@ -15,9 +15,9 @@ const Workflow: React.FC = () => {
   const steps: WorkflowStep[] = [
     {
       number: '01',
-      title: 'Secure upload to R2',
+      title: 'Secure upload to S3',
       description:
-        'Drag and drop videos, images, or PDFs. Uploads are encrypted and stored directly in secure Cloudflare R2 object storage.',
+        'Drag and drop videos, images, or PDFs. Uploads are encrypted and stored directly in secure S3 object storage.',
     },
     {
       number: '02',

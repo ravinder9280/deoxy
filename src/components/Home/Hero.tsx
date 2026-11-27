@@ -81,14 +81,9 @@ const Herosection = () => {
       <div className="py-10 flex md:flex-row flex-col gap-4">
         <div className="w-full flex overflow-hidden rounded-4xl shadow-lg">
           <img
-            src="/home/image2.webp"
+            src="/home/image.png"
             alt="Folders and files in Deoxy"
             className="w-full h-full object-contain dark:hidden"
-          />
-          <img
-            src="/home/image1.webp"
-            alt="Folders and files in Deoxy"
-            className="w-full h-full object-contain hidden dark:block"
           />
         </div>
       </div>

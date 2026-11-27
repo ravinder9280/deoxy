@@ -1,20 +1,25 @@
 'use client';
 
 import React from 'react';
-import Section from '@/components/shared/page';
+import Link from 'next/link';
+import Section from '@/components/shared/Section';
 
 interface FooterLink {
   label: string;
   href: string;
 }
 
-const quickLinks: FooterLink[] = [
-  { label: 'Features', href: '#feature' },
-  { label: 'Integration', href: '#integration' },
-  { label: 'FAQ', href: '#faq' },
-  { label: 'Workflow', href: '#workflow' },
-  { label: 'Pricing', href: '#pricing' },
-  { label: 'Github', href: 'https://github.com' },
+const productLinks: FooterLink[] = [
+  { label: 'Features', href: '/features' },
+  { label: 'Integrations', href: '/#integration' },
+  { label: 'Workflow', href: '/#workflow' },
+  { label: 'Pricing', href: '/pricing' },
+];
+
+const companyLinks: FooterLink[] = [
+  { label: 'About Us', href: '/about' },
+  { label: 'Contact', href: '/contact' },
+  { label: 'FAQ', href: '/#faq' },
 ];
 
 const FooterLinkColumn = ({ title, links }: { title: string; links: FooterLink[] }) => (
@@ -29,7 +34,7 @@ const FooterLinkColumn = ({ title, links }: { title: string; links: FooterLink[]
             {isExternal ? (
               <a href={link.href} target="_blank" rel="noopener noreferrer" className={baseClass}>{link.label}</a>
             ) : (
-              <a href={link.href} className={baseClass}>{link.label}</a>
+              <Link href={link.href} className={baseClass}>{link.label}</Link>
             )}
           </li>
         );
@@ -64,8 +69,8 @@ const Footer = () => {
           </div>
         </div>
         <div className="grid grid-cols-2 gap-12 mt-12 md:mt-0">
-          <FooterLinkColumn title="Features" links={quickLinks.slice(0, 3)} />
-          <FooterLinkColumn title="Links" links={quickLinks.slice(3, 6)} />
+          <FooterLinkColumn title="Product" links={productLinks} />
+          <FooterLinkColumn title="Company" links={companyLinks} />
         </div>
         <div className="mt-12 flex flex-col sm:flex-row sm:items-center justify-between border-t border-border pt-6 pb-2 col-span-1 md:col-span-2 gap-4">
           <p className="text-sm text-muted-foreground">&copy; {year} Deoxy. All rights reserved.</p>

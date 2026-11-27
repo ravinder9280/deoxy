@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import Section from '@/components/shared/page';
+import Section from '@/components/shared/Section';
 import SectionHeading from '@/components/SectionHeading';
 import FadeIn from '@/components/FadeIn';
 import { Button } from '@/components/ui/button';

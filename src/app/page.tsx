@@ -1,6 +1,6 @@
 "use client"
 
-import Section from '@/components/shared/page'
+import Section from '@/components/shared/Section'
 import Navbar from '@/components/Home/Navbar'
 import Herosection from '@/components/Home/Hero'
 import UnlimitedIntegrations from '@/components/Home/UnlimitedIntegrations'
@@ -31,14 +31,14 @@ const Home = () => {
       <Section id="usecase" className="pt-20 md:pt-32">
         <BentoGrid />
       </Section>
-      
+
       <Section id="faq" className="pt-20 md:pt-32 ">
         <Faq />
       </Section>
       <Section id="cta" className="pt-20">
         <CTA />
       </Section>
-    </> 
+    </>
   )
 }
 
